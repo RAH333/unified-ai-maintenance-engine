@@ -1,3 +1,29 @@
+# Unified AI Maintenance Engine (Scratch to Pro)
+
+An end-to-end Industrial AI framework that unifies **Preventive Maintenance (PM)**, **Predictive Maintenance (PdM)**, and **Corrective Maintenance (CM)** into a single closed-loop system for manufacturing plants.
+
+## How the Closed-Loop AI System Works
+1. **Foundation (Preventive Maintenance):** Tracks machine run-hours, load factors, and dynamic servicing intervals.
+2. **Core Intelligence (Predictive Maintenance):** Uses Machine Learning (**Isolation Forest** + **Random Forest Failure Classifier**) to detect early anomalies in vibration, temperature, and motor current, estimating Remaining Useful Life (RUL).
+3. **Rapid Execution (Corrective Maintenance):** Uses NLP similarity matching (**TF-IDF + Cosine Similarity**) over historical repair logs to generate instant Root Cause Analysis (RCA) and spare-part recommendations when a fault is predicted or occurs.
+
+## Project Architecture
+- `config/plant_assets.json` – Equipment thresholds, run-hours, and criticality ratings.
+- `data/historical_repair_logs.csv` – Historical technician logs for AI Corrective Maintenance retrieval.
+- `src/data_simulator.py` – Generates realistic IoT telemetry (healthy, degrading, and critical states).
+- `src/preventive_scheduler.py` – Dynamic run-hour and condition-adjusted PM scheduler.
+- `src/predictive_ai_engine.py` – Multi-stage ML anomaly detector and RUL estimator.
+- `src/corrective_assistant.py` – AI troubleshooting and RCA recommender from past logs.
+- `src/unified_orchestrator.py` – Master pipeline linking PdM alerts directly to PM & CM actions.
+
+## Quick Start
+```bash
+pip install -r requirements.txt
+python -m src.unified_orchestrator
+```
+
+
+
 # unified-ai-maintenance-engine
 This repository builds a complete, end-to-end AI Maintenance System from scratch to production level. It integrates Preventive Maintenance (PM), Predictive Maintenance (PdM), and Corrective Maintenance (CM) into one unified Python architecture so that live sensor predictions automatically update PM schedules and guide fast CM repairs.
 
