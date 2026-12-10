@@ -1,0 +1,6 @@
+log_id,asset_type,symptom_description,root_cause,corrective_action,spare_part_used,mttr_mins
+LOG-101,Vacuum Pump,High vibration and squealing noise at drive end bearing,Dry ball bearing cage wear due to grease degradation,Isolated power via LOTO and replaced drive-end 6205 bearing,Deep Groove Bearing 6205-2Z,45
+LOG-102,Vacuum Pump,Chamber failing to reach vacuum setpoint with high motor current,Exhaust silencer clogged and Viton door O-ring cracked,Replaced Viton O-ring and cleaned exhaust filter mesh,Viton O-Ring Kit,30
+LOG-103,Conveyor,Belt slipping and overheating near motor gearbox,Loose tensioner bolt and glazed V-belt surface,Cleaned pulley grooves replaced belt and aligned shafts,Timing Belt HTD-5M,35
+LOG-104,Conveyor,Wafer dropping from pneumatic suction gripper during transfer,Cracked silicone suction cup and clogged FRL filter bowl,Replaced suction cups and purged FRL moisture trap,Silicone Suction Cup 20mm,20
+LOG-105,Chiller,High discharge temperature and pump cavitation noise,Blocked suction strainer causing low coolant flow,Closed isolation valves cleaned Y-strainer and bled air,Strainer Mesh Gasket,25
