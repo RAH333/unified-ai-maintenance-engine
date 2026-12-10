@@ -41,7 +41,7 @@ def load_system():
 
 
 def main():
-    st.title("⚙️ Unified AI Maintenance Engine (PM + PdM + CM)")
+    st.title(" Unified AI Maintenance Engine (PM + PdM + CM)")
     st.markdown(
         "Simulate live IoT sensor telemetry to see how **Predictive Maintenance (PdM)** "
         "automatically tightens **Preventive Maintenance (PM)** schedules and triggers "
@@ -102,7 +102,7 @@ def main():
     left_col, right_col = st.columns(2)
 
     with left_col:
-        st.subheader("📅 Dynamic Preventive Maintenance (PM)")
+        st.subheader(" Dynamic Preventive Maintenance (PM)")
         st.info(
             f"**Schedule Priority:** `{pm_result['pm_priority']}`  \n"
             f"**Base PM Interval:** {asset['base_pm_interval_hours']} hrs  \n"
@@ -118,7 +118,7 @@ def main():
         )
 
     with right_col:
-        st.subheader("🛠️ AI Corrective Maintenance (CM) Assistant")
+        st.subheader(" AI Corrective Maintenance (CM) Assistant")
         if pdm_result["risk_level"] == 0:
             st.success(
                 "Equipment operating within healthy baseline. No corrective action required."
