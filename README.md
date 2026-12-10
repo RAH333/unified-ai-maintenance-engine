@@ -24,7 +24,9 @@ pip install -r requirements.txt
 python -m src.unified_orchestrator
 ```
 
-## Quick Start
+## How to Run & Push the Dashboard
+
+Run these commands in your terminal inside unified-ai-maintenance-engine:
 ```bash
 pip install streamlit
 streamlit run app.py
