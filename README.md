@@ -18,6 +18,8 @@ An end-to-end Industrial AI framework that unifies **Preventive Maintenance (PM)
 
 ## Quick Start
 ```bash
+git clone https://github.com/RAH333/unified-ai-maintenance-engine.git
+cd unified-ai-maintenance-engine
 pip install -r requirements.txt
 python -m src.unified_orchestrator
 ```
