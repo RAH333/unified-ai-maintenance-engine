@@ -1,0 +1,40 @@
+{
+  "assets": [
+    {
+      "asset_id": "PECVD-PUMP-01",
+      "name": "PECVD Dry Vacuum Pump",
+      "criticality": "A",
+      "base_pm_interval_hours": 720,
+      "current_run_hours": 695,
+      "limits": {
+        "max_vibration_mm_s": 4.5,
+        "max_temp_c": 72.0,
+        "max_current_a": 16.5
+      }
+    },
+    {
+      "asset_id": "SCREEN-CONV-02",
+      "name": "Screen Printer Drive Conveyor",
+      "criticality": "A",
+      "base_pm_interval_hours": 500,
+      "current_run_hours": 240,
+      "limits": {
+        "max_vibration_mm_s": 3.8,
+        "max_temp_c": 65.0,
+        "max_current_a": 12.0
+      }
+    },
+    {
+      "asset_id": "CHILLER-UNIT-01",
+      "name": "Diffusion Process Chiller",
+      "criticality": "B",
+      "base_pm_interval_hours": 1000,
+      "current_run_hours": 980,
+      "limits": {
+        "max_vibration_mm_s": 4.0,
+        "max_temp_c": 68.0,
+        "max_current_a": 22.0
+      }
+    }
+  ]
+}
